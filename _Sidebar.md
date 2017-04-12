@@ -2,6 +2,5 @@
 * [Home](Home)
 * [Examples](Examples)
 * Development
-  * API
-  * Parsers
-  * Clients
+  * [Parsers](Parsers)
+  * [Clients](Clients)
