@@ -1,5 +1,5 @@
 # Integrations
-## Working with Syslog
+## Syslog
 ```
 $ csirtg-smrt -r csirtg.yml -f port-scanners --client syslog --remote localhost:514
 ```
