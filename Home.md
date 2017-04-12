@@ -1,5 +1,5 @@
 # Getting Started
-Parse data using simple YAML and throw that data just about anywhere.
+Parse data using YAML and throw that data just about anywhere.
 
 ```
 $ [sudo] pip install csirtg-smrt
