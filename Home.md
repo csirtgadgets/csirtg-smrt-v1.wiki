@@ -17,24 +17,3 @@ $ csirtg-smrt -r csirtg.yml -f port-scanners --format table|csv|bro
 | white | everyone | 2017-04-12T16:20:29.00000Z |    5.238.33.0   |   1   |    9.0     | scanner | sourced from firewall logs (in.. |       | csirtg.io |
 ...
 ```
-
-# Integrations
-### Working with Syslog
-```
-$ csirtg-smrt -r csirtg.yml -f port-scanners --client syslog --remote localhost:514
-```
-
-### Working with CIF
-```
-$ csirtg-smrt -r csirtg.yml -f port-scanners --client cif --config ~/.cif.yml
-```
-
-### Working with ElasticSearch
-```
-$ csirtg-smrt -r csirtg.yml -f port-scanners --client elasticsearch --remote http://localhost:9200
-```
-
-### Working with Bro
-```
-$ csirtg-bro --tail /var/log/notices.log -d
-```
