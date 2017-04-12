@@ -6,9 +6,6 @@ $ [sudo] pip install csirtg-smrt
 $ curl https://raw.githubusercontent.com/csirtgadgets/csirtg-smrt-py/master/examples/csirtg.yml > csirtg.yml
 $ csirtg-smrt -r csirtg.yml -f port-scanners --format table|csv|bro
 
-017-04-12 12:22:26,244 - INFO - csirtg_smrt.smrt[416] - loglevel is: INFO
-2017-04-12 12:22:26,244 - INFO - csirtg_smrt.smrt[116] - processing csirtg.yml
-2017-04-12 12:22:26,251 - INFO - csirtg_smrt.smrt[315] - processing: csirtg.yml - csirtg.io:port-scanners
 +-------+----------+----------------------------+-----------------+-------+------------+---------+----------------------------------+-------+-----------+
 |  tlp  |  group   |          lasttime          |    indicator    | count | confidence |   tags  |           description            | rdata | provider  |
 +-------+----------+----------------------------+-----------------+-------+------------+---------+----------------------------------+-------+-----------+
