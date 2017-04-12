@@ -31,3 +31,8 @@ $ csirtg-smrt -r csirtg.yml -f port-scanners --client cif --config ~/.cif.yml
 ```
 $ csirtg-smrt -r csirtg.yml -f port-scanners --client elasticsearch --remote http://localhost:9200
 ```
+
+# Working with Bro
+```
+$ csirtg-bro --tail /var/log/notices.log -d
+```
