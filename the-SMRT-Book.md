@@ -25,6 +25,14 @@ https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator
 * syslog
 * zmq
 
+## Output Formats
+* json
+* bind
+* bro
+* snort
+* csv
+* table
+
 ## Apps
  https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/client
 
