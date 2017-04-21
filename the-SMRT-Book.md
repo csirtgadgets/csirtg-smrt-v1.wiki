@@ -3,7 +3,7 @@
 
 # Chapter 2 - Getting Started
 ## Inputs
-* syslog
+* stdin
 * http
 * zyre
 * syslog
