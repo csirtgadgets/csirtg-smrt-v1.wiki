@@ -5,4 +5,4 @@
 * [Development](Development)
   * [Parsers](Parsers)
   * [Clients](Clients)
-* [the Book](The SMRT Book)
+* [the Book](the-SMRT-Book)
