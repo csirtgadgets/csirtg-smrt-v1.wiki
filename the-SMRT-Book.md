@@ -1,7 +1,11 @@
 # Chapter 1 - Introduction
 ## csirtg-indicator
 
-# Chapter 2 - Getting Started
+# Chapter 2 - Installation
+
+```$ [sudo] pip install csirtg-smrt```
+
+# Chapter 3 - Getting Started
 ## Inputs / Parser
 https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/parser
 
@@ -37,7 +41,7 @@ https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator
 * bro
 * sie
 
-# Chapter 3 - the HTTP App
+# Chapter 4 - the HTTP App
 ## Preexisting configurations
 * Spamhaus
 * Dataplane
