@@ -62,6 +62,7 @@ https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator
 Describe the rules configuration
  * https://github.com/csirtgadgets/csirtg-indicator-py/blob/master/csirtg_indicator/constants.py#L31
  * Changes:
-  * otype -> itype
-  * observable -> indicator
+   * otype -> itype
+   * observable -> indicator
+   * confidence -> 1-10
  * Previous: https://github.com/csirtgadgets/massive-octo-spice/blob/develop/src/rules/example/csv_example.yml
