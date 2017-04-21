@@ -1,4 +1,14 @@
 # Chapter 1 - Introduction
+
+## Features
+ * Fetch
+ * Listening
+ * Parse 
+ * Map
+ * Output
+ * Cacheing data feeds - is the data feed new
+ * State - remembers intelligence seem previously
+
 ## csirtg-indicator
 
 # Chapter 2 - Installation
