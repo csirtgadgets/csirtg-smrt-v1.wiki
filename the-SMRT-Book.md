@@ -36,3 +36,9 @@ https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator
 * zyre
 * bro
 * sie
+
+# Chapter 3 - the HTTP App
+## Preexisting configurations
+* Spamhaus
+* Dataplane
+* ...
