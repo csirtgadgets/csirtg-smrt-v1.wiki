@@ -2,13 +2,7 @@
 ## csirtg-indicator
 
 # Chapter 2 - Getting Started
-## Inputs
-* stdin
-* http
-* zyre
-* syslog
-
-## Parsers
+## Inputs / Parser
 https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/parser
 
 * delimited (csv, tsv, pipe, etc)
@@ -18,13 +12,6 @@ https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/parser
 * email
 * cef
 
-## Transports
-https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator/format
-
-* stdout
-* syslog
-* zmq
-
 ## Outputs
 * json
 * bind
@@ -33,6 +20,13 @@ https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator
 * csv
 * table
 
+## Transports
+https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator/format
+* stdin
+* stdout
+* http
+* syslog
+* zmq
 ## Apps
  https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/client
 
