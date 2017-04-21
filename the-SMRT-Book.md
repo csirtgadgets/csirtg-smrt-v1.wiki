@@ -18,14 +18,14 @@ https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/parser
 * email
 * cef
 
-## Outputs
+## Transports
 https://github.com/csirtgadgets/csirtg-indicator-py/tree/master/csirtg_indicator/format
 
 * stdout
 * syslog
 * zmq
 
-## Output Formats
+## Outputs
 * json
 * bind
 * bro
