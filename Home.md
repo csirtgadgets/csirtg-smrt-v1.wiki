@@ -1,6 +1,4 @@
 # Getting Started
-  [![YouTube](https://img.youtube.com/vi/0f6WLga2a6s/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/0f6WLga2a6s)
-
 Parse data using YAML and throw that data just about anywhere.
 
 ```
@@ -16,3 +14,5 @@ $ csirtg-smrt -r csirtg.yml -f port-scanners --format table|csv|bro
 | white | everyone | 2017-04-12T16:20:29.00000Z |    5.238.33.0   |   1   |    9.0     | scanner | sourced from firewall logs (in.. |       | csirtg.io |
 ...
 ```
+
+[![YouTube](https://img.youtube.com/vi/0f6WLga2a6s/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/0f6WLga2a6s)
