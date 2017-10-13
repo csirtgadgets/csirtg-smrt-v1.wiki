@@ -15,4 +15,4 @@ $ csirtg-smrt -r csirtg.yml -f port-scanners --format table|csv|bro
 ...
 ```
 
-[![YouTube](https://img.youtube.com/vi/0f6WLga2a6s/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/0f6WLga2a6s)
+[![YouTube](https://img.youtube.com/vi/0f6WLga2a6s/0.jpg)](https://www.youtube.com/watch?v=0f6WLga2a6s)
