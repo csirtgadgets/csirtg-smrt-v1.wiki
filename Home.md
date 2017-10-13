@@ -1,4 +1,6 @@
 # Getting Started
+[![YouTube](https://img.youtube.com/vi/https://youtu.be/0f6WLga2a6s/0.jpg)](https://www.youtube.com/watch?v=https://youtu.be/0f6WLga2a6s)
+
 Parse data using YAML and throw that data just about anywhere.
 
 ```
