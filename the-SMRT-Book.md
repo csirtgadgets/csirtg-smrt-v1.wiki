@@ -25,7 +25,7 @@ https://github.com/csirtgadgets/csirtg-smrt-py/tree/master/csirtg_smrt/parser
 * stix
 * email
 * cef
-* cifv3
+* cifv2
 * cifv3
 
 ## Outputs
